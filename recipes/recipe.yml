@@ -34,6 +34,7 @@ modules:
         - btop
         - xorg-x11-server-Xorg
         - openbox
+        - labwc
     remove:
       packages:
         - htop
