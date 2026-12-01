@@ -32,7 +32,6 @@ modules:
         - power-profiles-daemon
         - emacs
         - btop
-        - xorg-x11-server-Xorg
         - openbox
         - labwc
         - mango
