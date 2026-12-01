@@ -35,6 +35,7 @@ modules:
         - xorg-x11-server-Xorg
         - openbox
         - labwc
+        - mango
     remove:
       packages:
         - htop
